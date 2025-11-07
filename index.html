@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Posts • JSONPlaceholder</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4 2.5 7-7-4.5L5 20l2.5-7L2 9h7z"/></svg>
+      <h1>Posts</h1>
+      <span class="muted">JSONPlaceholder</span>
+    </div>
+
+    <div class="actions">
+      <div class="field">
+        <input id="q" type="search" placeholder="Buscar título ou texto…" aria-label="Buscar" />
+      </div>
+
+      <div class="field">
+        <select id="userFilter" aria-label="Filtrar por usuário">
+          <option value="">Todos os usuários</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <select id="order" aria-label="Ordenar">
+          <option value="title-asc">Título (A-Z)</option>
+          <option value="title-desc">Título (Z-A)</option>
+          <option value="id-asc">ID crescente</option>
+          <option value="id-desc">ID decrescente</option>
+        </select>
+      </div>
+
+      <button id="refresh" class="btn" aria-label="Atualizar">Atualizar</button>
+      <button id="theme" class="btn" aria-label="Alternar tema">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <ul id="list" class="list" aria-label="Lista de posts"></ul>
+
+    <nav class="pager" aria-label="Paginação">
+      <button class="btn" id="prev" disabled>◀ Anterior</button>
+      <span id="pageInfo" class="muted">Página 1/1</span>
+      <button class="btn" id="next" disabled>Próxima ▶</button>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <small>Dados: <a href="https://jsonplaceholder.typicode.com/posts" target="_blank" rel="noreferrer">jsonplaceholder.typicode.com/posts</a></small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
